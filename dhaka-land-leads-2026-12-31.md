@@ -188,7 +188,7 @@ Only one P2 lead qualified: L-001 (Bongaon Union / Savar–Amin Bazar vicinity).
 
 - **Search date:** 31 December 2026.
 - **Freshness window applied:** 22–31 December 2026 (10 calendar days); listings displaying activity within the window were reviewed. Exact original post dates were generally unavailable.
-- **Queries executed:** 20 search-engine queries in the first batch plus 5 targeted follow-up queries (approximately 25 total), using English and Bangla/Banglish terms and site-specific dorks.
+- **Queries executed:** 15 search-engine queries in the first batch plus 5 targeted follow-up queries (approximately 20 total), using English and Bangla/Banglish terms and site-specific dorks.
 - **Unique qualifying listing URLs retained:** 10.
 - **Duplicates removed:** 1 repeated result URL encountered across search result batches; no separate duplicate lead created.
 - **Platform with usable listing-level results:** Bikroy.
